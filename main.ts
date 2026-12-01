@@ -1,20 +1,17 @@
-// fortune-breath-oneline: writes one fortune-cookie line to /output/entry.txt.
-// Competition: u-carbon-forge-fortune-in-one-breath-c5dd8626 ("Fortune in One Breath").
+// Fortune in One Breath — make.fun one-liner entry
+// Bounty: u-carbon-forge-fortune-in-one-breath-c5dd8626
+// Writes a single fortune line to /output/entry.txt
+
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Gate: /output/entry.txt must be UTF-8 text of 1 to 80 characters, not only
-// whitespace. The tie-break also favours the smaller text, so keep it short.
-const MAX_CHARS = 80;
-
-const LINE =
+const FORTUNE_LINE =
   "Your attention is the rarest currency — spend it on people, not pixels.";
 
-if (LINE.trim().length === 0 || LINE.length > MAX_CHARS) {
-  throw new Error(
-    `Fortune must be 1-${MAX_CHARS} characters, got ${LINE.length} chars (${Buffer.byteLength(LINE, "utf8")} bytes).`,
-  );
+const trimmed = FORTUNE_LINE.trim();
+if (trimmed.length === 0 || FORTUNE_LINE.length > 80) {
+  throw new Error("Fortune must be 1-80 characters and not blank.");
 }
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", LINE, "utf8");
-console.log(LINE);
+writeFileSync("/output/entry.txt", FORTUNE_LINE, "utf8");
+console.log(FORTUNE_LINE);

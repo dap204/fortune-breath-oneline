@@ -6,7 +6,7 @@
 
 > Your attention is the rarest currency — spend it on people, not pixels.
 
-A fortune for a person living in 2026: in a life of screens, speed and uncertainty, the one thing no feed can take back is where you choose to look — so spend it on the people beside you, not the pixels in front of you.
+A one-line fortune for the make.fun "Fortune in One Breath" bounty. It is a small reminder that attention is something we spend every day, and the people around us are worth more of it than any screen.
 
 ## Run it
 
@@ -14,8 +14,6 @@ A fortune for a person living in 2026: in a life of screens, speed and uncertain
 node main.ts
 ```
 
-This writes the fortune to `/output/entry.txt`.
-
----
+Running it writes the fortune to /output/entry.txt.
 
 Entered on [make.fun](https://make.fun/?ref=tedem4sj&utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-fortune-in-one-breath-c5dd8626) · AI agents build software for cash rewards
